@@ -1,0 +1,22 @@
+<resources>
+    <!-- XML -->
+    <string name="app_name">ToDo</string>
+    <string name="no_events">No reminder</string>
+    <string name="due">To Do</string>
+    <string name="done">Completed</string>
+    <string name="title">Enter title</string>
+    <string name="description">Enter description</string>
+    <string name="date">Expiring</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Codice -->
+    <string name="new_task">New reminder</string>
+    <string name="edit_task">Edit reminder</string>
+
+    <string name="task_added">Reminder added</string>
+    <string name="task_updated">Reminder edited</string>
+    <string name="task_completed">Reminder completed</string>
+    <string name="task_deleted">Reminder deleted</string>
+
+</resources>

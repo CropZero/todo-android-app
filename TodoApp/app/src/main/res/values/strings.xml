@@ -1,0 +1,22 @@
+<resources>
+    <!-- XML -->
+    <string name="app_name">Promemoria</string>
+    <string name="no_events">Nessun promemoria</string>
+    <string name="due">In scadenza</string>
+    <string name="done">Completato</string>
+    <string name="title">Inserisci titolo</string>
+    <string name="description">Inserisci descrizione</string>
+    <string name="date">Scadenza</string>
+    <string name="save">Salva</string>
+    <string name="cancel">Annulla</string>
+
+    <!-- Codice -->
+    <string name="new_task">Nuovo promemoria</string>
+    <string name="edit_task">Modifica promemoria</string>
+
+    <string name="task_added">Promemoria aggiunto</string>
+    <string name="task_updated">Promemoria modificato</string>
+    <string name="task_completed">Promemoria completato</string>
+    <string name="task_deleted">Promemoria eliminato</string>
+
+</resources>
